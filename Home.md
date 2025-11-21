@@ -29,7 +29,7 @@
 le problème vient du serveur DNS.
 
 En consultant le fichier /etc/bind/named.conf, on voit ceci :
-<img width="497" height="432" alt="image" src="https://github.com/user-attachments/assets/06cf6668-50db-4321-b2dd-b33cf0886db0" />
+<img width="528" height="416" alt="image" src="https://github.com/user-attachments/assets/43ca9ea0-5814-447e-9f01-f243ec91a5fb" />
 
 Le problème vient de la section "allow-recursion { 192.168.1.0/24; 127.0.0.1/32; };" qui n'autorise pas la résolution récursive dans le réseau donné.
 
