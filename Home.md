@@ -29,7 +29,7 @@
 le problème vient du serveur DNS.
 
 En consultant le fichier /etc/bind/named.conf, on voit ceci :
-options { directory "/var/cache/bind"; allow-recursion { 192.168.1.0/24; 127.0.0.1/32; }; // Configure the IPs to listen on here. listen-on { any; }; listen-on-v6 { none; }; pid-file "/var/run/named/named.pid"; allow-transfer { none; }; dnssec-validation no; }; zone "." IN { type hint; file "/usr/share/dns/root.hints"; }; zone "woodytoys.lab" IN { type forward; forwarders{192.168.0.3;}; }; zone "0.168.192.in-addr.arpa" IN { type forward; forwarders{192.168.0.3;}; };
+<img width="497" height="432" alt="image" src="https://github.com/user-attachments/assets/06cf6668-50db-4321-b2dd-b33cf0886db0" />
 
 Le problème vient de la section "allow-recursion { 192.168.1.0/24; 127.0.0.1/32; };" qui n'autorise pas la résolution récursive dans le réseau donné.
 
